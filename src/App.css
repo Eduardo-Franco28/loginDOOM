@@ -1,0 +1,26 @@
+main{
+  display: flex;
+  height: 100vh;
+}
+.aura{
+  flex: 0.5;
+  background-image: url("./assets/Doom_Slayer.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.loginSection{
+  flex: 0.5;
+  background-color: rgba(0, 0, 0, 0.644);
+}
+.title{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+}
